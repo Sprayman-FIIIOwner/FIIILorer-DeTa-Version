@@ -1,0 +1,20 @@
+{
+  "name": "fiiilorer-deta-version",
+  "version": "0.0.1",
+  "description": "Derived understanding for a FIII Browser",
+  "homepage": "https://github.com/Sprayman-FIIIOwner/FIIILorer-DeTa-Version#readme",
+  "bugs": {
+    "url": "https://github.com/Sprayman-FIIIOwner/FIIILorer-DeTa-Version/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sprayman-FIIIOwner/FIIILorer-DeTa-Version.git"
+  },
+  "license": "MIT",
+  "author": "Sprayman X Azfar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm start"
+  }
+}
